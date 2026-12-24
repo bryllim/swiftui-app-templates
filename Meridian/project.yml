@@ -1,0 +1,68 @@
+name: Meridian
+options:
+  bundleIdPrefix: com.bryllim.templates
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  # The instrument's renderer. A target of its own so that it is always optimised: without that, a Debug
+  # build would take most of a second over a picture that should take a few thousandths of one.
+  Gimbal:
+    type: library.static
+    platform: iOS
+    sources: [Gimbal]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.meridian.gimbal
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        SWIFT_COMPILATION_MODE: wholemodule
+  Meridian:
+    type: application
+    platform: iOS
+    sources:
+      - path: Meridian
+        excludes: ["Resources/Fonts/*.txt"]
+    dependencies:
+      - target: Gimbal
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.meridian
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Meridian/Resources/Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: Meridian
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.travel
+  MeridianTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [MeridianTests]
+    dependencies:
+      - target: Meridian
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.meridian.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Meridian:
+    build:
+      targets:
+        Meridian: all
+        MeridianTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets: [MeridianTests]
+    profile:
+      config: Release
+    archive:
+      config: Release

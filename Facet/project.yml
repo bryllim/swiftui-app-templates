@@ -1,0 +1,81 @@
+name: Facet
+options:
+  bundleIdPrefix: com.bryllim.templates
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  Lapidary:
+    type: library.static
+    platform: iOS
+    sources: [Lapidary]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.facet.lapidary
+        SKIP_INSTALL: YES
+        # The stones are ray traced here. Unoptimised Swift is about a hundred times slower at it, so this one
+        # target is always built for speed, in Debug as well.
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        SWIFT_COMPILATION_MODE: wholemodule
+  Facet:
+    type: application
+    platform: iOS
+    sources:
+      - path: Facet
+        excludes: ["Resources/Info.plist"]
+    info:
+      path: Facet/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Facet
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIAppFonts: [Figtree-Variable.ttf, Gloock-Regular.ttf]
+        UILaunchScreen:
+          UIColorName: LaunchGround
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        ITSAppUsesNonExemptEncryption: false
+    dependencies:
+      - target: Lapidary
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.facet
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+  FacetTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [FacetTests]
+    dependencies:
+      - target: Facet
+      - target: Lapidary
+        link: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.facet.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Facet:
+    build:
+      targets:
+        Facet: all
+        FacetTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets: [FacetTests]
+    profile:
+      config: Release
+    archive:
+      config: Release

@@ -1,0 +1,46 @@
+import Foundation
+
+extension SampleLibrary {
+    /// Verbs that turn up in nearly every conversation.
+    static let spanishVerbs: [Card] = [
+        Card(front: "hablar", back: "to speak", example: "Hablo con mi hermana todos los días.", exampleMeaning: "I talk to my sister every day."),
+        Card(front: "comer", back: "to eat", example: "Comemos a las dos.", exampleMeaning: "We eat at two."),
+        Card(front: "vivir", back: "to live", example: "Vivo cerca del río.", exampleMeaning: "I live near the river."),
+        Card(front: "ser", back: "to be, by nature", example: "Es de Sevilla.", exampleMeaning: "She is from Seville."),
+        Card(front: "estar", back: "to be, for now", example: "El café está frío.", exampleMeaning: "The coffee is cold."),
+        Card(front: "tener", back: "to have", example: "Tengo dos hijos.", exampleMeaning: "I have two children."),
+        Card(front: "hacer", back: "to do, to make", example: "¿Qué haces mañana?", exampleMeaning: "What are you doing tomorrow?"),
+        Card(front: "ir", back: "to go", example: "Voy al mercado.", exampleMeaning: "I’m going to the market."),
+        Card(front: "venir", back: "to come", example: "¿Vienes con nosotros?", exampleMeaning: "Are you coming with us?"),
+        Card(front: "poder", back: "to be able to", example: "No puedo dormir.", exampleMeaning: "I can’t sleep."),
+        Card(front: "querer", back: "to want, to love", example: "Quiero un vaso de agua.", exampleMeaning: "I want a glass of water."),
+        Card(front: "saber", back: "to know a fact", example: "No sé la respuesta.", exampleMeaning: "I don’t know the answer."),
+        Card(front: "conocer", back: "to know a person or place", example: "¿Conoces Granada?", exampleMeaning: "Do you know Granada?"),
+        Card(front: "decir", back: "to say, to tell", example: "Siempre dice la verdad.", exampleMeaning: "He always tells the truth."),
+        Card(front: "ver", back: "to see", example: "Nos vemos el lunes.", exampleMeaning: "See you on Monday."),
+        Card(front: "dar", back: "to give", example: "Te doy mi número.", exampleMeaning: "I’ll give you my number."),
+        Card(front: "poner", back: "to put", example: "Pon las llaves en la mesa.", exampleMeaning: "Put the keys on the table."),
+        Card(front: "salir", back: "to leave, to go out", example: "El tren sale a las nueve.", exampleMeaning: "The train leaves at nine."),
+        Card(front: "llegar", back: "to arrive", example: "Siempre llega tarde.", exampleMeaning: "She always arrives late."),
+        Card(front: "traer", back: "to bring", example: "¿Me traes la cuenta?", exampleMeaning: "Will you bring me the bill?"),
+        Card(front: "llevar", back: "to carry, to wear", example: "Lleva un abrigo azul.", exampleMeaning: "She’s wearing a blue coat."),
+        Card(front: "dejar", back: "to leave behind, to let", example: "Dejé el paraguas en casa.", exampleMeaning: "I left my umbrella at home."),
+        Card(front: "encontrar", back: "to find", example: "No encuentro mis gafas.", exampleMeaning: "I can’t find my glasses."),
+        Card(front: "pensar", back: "to think", example: "Pienso en ti.", exampleMeaning: "I think about you."),
+        Card(front: "creer", back: "to believe", example: "No me lo creo.", exampleMeaning: "I don’t believe it."),
+        Card(front: "sentir", back: "to feel, to be sorry", example: "Lo siento mucho.", exampleMeaning: "I’m very sorry."),
+        Card(front: "pedir", back: "to ask for, to order", example: "Pedimos dos cafés.", exampleMeaning: "We ordered two coffees."),
+        Card(front: "preguntar", back: "to ask a question", example: "Pregunta a tu madre.", exampleMeaning: "Ask your mother."),
+        Card(front: "esperar", back: "to wait, to hope", example: "Te espero fuera.", exampleMeaning: "I’ll wait for you outside."),
+        Card(front: "empezar", back: "to begin", example: "La película empieza a las ocho.", exampleMeaning: "The film starts at eight."),
+        Card(front: "dormir", back: "to sleep", example: "Duermo mal cuando hace calor.", exampleMeaning: "I sleep badly when it’s hot."),
+        Card(front: "volver", back: "to return", example: "Vuelvo en cinco minutos.", exampleMeaning: "I’ll be back in five minutes."),
+        Card(front: "jugar", back: "to play a game", example: "Juegan al fútbol los sábados.", exampleMeaning: "They play football on Saturdays."),
+        Card(front: "conducir", back: "to drive", example: "Mi padre conduce despacio.", exampleMeaning: "My father drives slowly."),
+        Card(front: "enseñar", back: "to teach, to show",
+             example: "Enseña música en un instituto.", exampleMeaning: "He teaches music at a secondary school."),
+        Card(front: "oír", back: "to hear", example: "No te oigo bien.", exampleMeaning: "I can’t hear you well."),
+        Card(front: "añadir", back: "to add", example: "Añade un poco de sal.", exampleMeaning: "Add a little salt."),
+        Card(front: "averiguar", back: "to find out", example: "Tengo que averiguarlo.", exampleMeaning: "I have to find out.")
+    ]
+}

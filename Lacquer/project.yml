@@ -1,0 +1,89 @@
+name: Lacquer
+options:
+  bundleIdPrefix: com.bryllim.templates
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: false
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    IPHONEOS_DEPLOYMENT_TARGET: "17.0"
+    TARGETED_DEVICE_FAMILY: "1"
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: ""
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  # The two workshops. Each is a target of its own so that it is always optimised: without that, a
+  # Debug build takes many seconds over a picture or a piece of music that should take well under one.
+  Pressroom:
+    type: library.static
+    platform: iOS
+    sources: [Pressroom]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.lacquer.pressroom
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        SWIFT_COMPILATION_MODE: wholemodule
+  Bandroom:
+    type: library.static
+    platform: iOS
+    sources: [Bandroom]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.lacquer.bandroom
+        SWIFT_OPTIMIZATION_LEVEL: "-O"
+        SWIFT_COMPILATION_MODE: wholemodule
+  Lacquer:
+    type: application
+    platform: iOS
+    sources:
+      - path: Lacquer
+        excludes: ["Resources/Info.plist"]
+    dependencies:
+      - target: Pressroom
+      - target: Bandroom
+    info:
+      path: Lacquer/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Lacquer
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIAppFonts: [BricolageGrotesque.ttf]
+        UIBackgroundModes: [audio]
+        UILaunchScreen:
+          UIColorName: LaunchGround
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        ITSAppUsesNonExemptEncryption: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.lacquer
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ENABLE_PREVIEWS: YES
+  LacquerTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources: [LacquerTests]
+    dependencies:
+      - target: Lacquer
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.bryllim.templates.lacquer.tests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  Lacquer:
+    build:
+      targets:
+        Lacquer: all
+        LacquerTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets: [LacquerTests]
+    profile:
+      config: Release
+    archive:
+      config: Release
