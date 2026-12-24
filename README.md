@@ -21,7 +21,7 @@ Budget tracker. It shows what is left to spend, today and this month. A single g
 
 | Home | Budgets | Home in light |
 | --- | --- | --- |
-| ![Pearl, home](Pearl/Docs/home-dark.png) | ![Pearl, budgets](Pearl/Docs/budgets.png) | ![Pearl, home in light](Pearl/Docs/home-light.png) |
+| <img src="Pearl/Docs/home-dark.png" alt="Pearl, home" width="220"> | <img src="Pearl/Docs/budgets.png" alt="Pearl, budgets" width="220"> | <img src="Pearl/Docs/home-light.png" alt="Pearl, home in light" width="220"> |
 
 [Read more about Pearl](Pearl/README.md)
 
@@ -31,7 +31,7 @@ Habit tracker. Each habit is a light. Hold it to mark the habit done, and the ro
 
 | Today | Holding a light | Today in light |
 | --- | --- | --- |
-| ![Lumen, today](Lumen/Docs/home-dark.png) | ![Lumen, holding a light](Lumen/Docs/hold.png) | ![Lumen, today in light](Lumen/Docs/home-light.png) |
+| <img src="Lumen/Docs/home-dark.png" alt="Lumen, today" width="220"> | <img src="Lumen/Docs/hold.png" alt="Lumen, holding a light" width="220"> | <img src="Lumen/Docs/home-light.png" alt="Lumen, today in light" width="220"> |
 
 [Read more about Lumen](Lumen/README.md)
 
@@ -41,7 +41,7 @@ Workout log and rest timer. A machined steel weight heats up as you train and co
 
 | Today | Lifting | Today in light |
 | --- | --- | --- |
-| ![Klang, today](Klang/Docs/home-dark.png) | ![Klang, lifting](Klang/Docs/live.png) | ![Klang, today in light](Klang/Docs/home-light.png) |
+| <img src="Klang/Docs/home-dark.png" alt="Klang, today" width="220"> | <img src="Klang/Docs/live.png" alt="Klang, lifting" width="220"> | <img src="Klang/Docs/home-light.png" alt="Klang, today in light" width="220"> |
 
 [Read more about Klang](Klang/README.md)
 
@@ -51,7 +51,7 @@ Micro-journal. One small page at a time, each kept in a mood. Pages are transluc
 
 | Home | Writing | Home in light |
 | --- | --- | --- |
-| ![Vellum, home](Vellum/Docs/home-dark.png) | ![Vellum, writing](Vellum/Docs/compose.png) | ![Vellum, home in light](Vellum/Docs/home-light.png) |
+| <img src="Vellum/Docs/home-dark.png" alt="Vellum, home" width="220"> | <img src="Vellum/Docs/compose.png" alt="Vellum, writing" width="220"> | <img src="Vellum/Docs/home-light.png" alt="Vellum, home in light" width="220"> |
 
 [Read more about Vellum](Vellum/README.md)
 
@@ -61,7 +61,7 @@ Storefront. Twenty-four household objects you can turn by hand, in every finish.
 
 | Shop | A product | Shop in light |
 | --- | --- | --- |
-| ![Slowgoods, shop](Slowgoods/Docs/home-dark.png) | ![Slowgoods, a product](Slowgoods/Docs/product.png) | ![Slowgoods, shop in light](Slowgoods/Docs/home-light.png) |
+| <img src="Slowgoods/Docs/home-dark.png" alt="Slowgoods, shop" width="220"> | <img src="Slowgoods/Docs/product.png" alt="Slowgoods, a product" width="220"> | <img src="Slowgoods/Docs/home-light.png" alt="Slowgoods, shop in light" width="220"> |
 
 [Read more about Slowgoods](Slowgoods/README.md)
 
@@ -71,7 +71,7 @@ Trip planner. The next trip is an instrument: a globe in a set of rings, with th
 
 | Now | The plan | Now in light |
 | --- | --- | --- |
-| ![Meridian, now](Meridian/Docs/home-dark.png) | ![Meridian, the plan](Meridian/Docs/plan.png) | ![Meridian, now in light](Meridian/Docs/home-light.png) |
+| <img src="Meridian/Docs/home-dark.png" alt="Meridian, now" width="220"> | <img src="Meridian/Docs/plan.png" alt="Meridian, the plan" width="220"> | <img src="Meridian/Docs/home-light.png" alt="Meridian, now in light" width="220"> |
 
 [Read more about Meridian](Meridian/README.md)
 
@@ -81,7 +81,7 @@ Focus timer. A black stone lies in raked sand, and each minute you focus draws o
 
 | Setting a length | The garden | Setting a length in light |
 | --- | --- | --- |
-| ![Basalt, setting a length](Basalt/Docs/home-dark.png) | ![Basalt, the garden](Basalt/Docs/garden.png) | ![Basalt, setting a length in light](Basalt/Docs/home-light.png) |
+| <img src="Basalt/Docs/home-dark.png" alt="Basalt, setting a length" width="220"> | <img src="Basalt/Docs/garden.png" alt="Basalt, the garden" width="220"> | <img src="Basalt/Docs/home-light.png" alt="Basalt, setting a length in light" width="220"> |
 
 [Read more about Basalt](Basalt/README.md)
 
@@ -91,7 +91,7 @@ Weather. One cloud over the sea, under the real sun and moon of the place you ch
 
 | Home at golden hour | A storm | Places |
 | --- | --- | --- |
-| ![Cirrus, home at golden hour](Cirrus/Docs/home-dark.png) | ![Cirrus, a storm](Cirrus/Docs/storm.png) | ![Cirrus, places](Cirrus/Docs/places.png) |
+| <img src="Cirrus/Docs/home-dark.png" alt="Cirrus, home at golden hour" width="220"> | <img src="Cirrus/Docs/storm.png" alt="Cirrus, a storm" width="220"> | <img src="Cirrus/Docs/places.png" alt="Cirrus, places" width="220"> |
 
 [Read more about Cirrus](Cirrus/README.md)
 
@@ -101,7 +101,7 @@ Music player. A shelf of translucent coloured records and a deck with a working 
 
 | The shelf | The player | The shelf in light |
 | --- | --- | --- |
-| ![Lacquer, the shelf](Lacquer/Docs/home-dark.png) | ![Lacquer, the player](Lacquer/Docs/player.png) | ![Lacquer, the shelf in light](Lacquer/Docs/home-light.png) |
+| <img src="Lacquer/Docs/home-dark.png" alt="Lacquer, the shelf" width="220"> | <img src="Lacquer/Docs/player.png" alt="Lacquer, the player" width="220"> | <img src="Lacquer/Docs/home-light.png" alt="Lacquer, the shelf in light" width="220"> |
 
 [Read more about Lacquer](Lacquer/README.md)
 
@@ -111,13 +111,13 @@ Flashcards with spaced repetition. Each deck is a rough stone, and every word yo
 
 | Home | Reviewing | Home in light |
 | --- | --- | --- |
-| ![Facet, home](Facet/Docs/home-dark.png) | ![Facet, reviewing](Facet/Docs/study.png) | ![Facet, home in light](Facet/Docs/home-light.png) |
+| <img src="Facet/Docs/home-dark.png" alt="Facet, home" width="220"> | <img src="Facet/Docs/study.png" alt="Facet, reviewing" width="220"> | <img src="Facet/Docs/home-light.png" alt="Facet, home in light" width="220"> |
 
 [Read more about Facet](Facet/README.md)
 
 ## Run one
 
-The apps target iOS 17.0 and need an Xcode with Swift 6. They were built and tested with Xcode 27.3 on an iOS 27.3 simulator. They have not been run on iOS 17 itself or on a physical phone yet. They have not been run on iOS 17 itself or on a physical phone yet.
+The apps target iOS 17.0 and need an Xcode with Swift 6. They were built and tested with Xcode 27.3 on an iOS 27.3 simulator. They have not been run on iOS 17 itself or on a physical phone yet.
 
 1. Open `<App>/<App>.xcodeproj`.
 2. Pick an iPhone simulator and press Run.
