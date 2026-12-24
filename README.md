@@ -21,7 +21,7 @@ Budget tracker. It shows what is left to spend, today and this month. A single g
 
 | Home | Budgets | Home in light |
 | --- | --- | --- |
-| <img src="Pearl/Docs/home-dark.png" alt="Pearl, home" width="220"> | <img src="Pearl/Docs/budgets.png" alt="Pearl, budgets" width="220"> | <img src="Pearl/Docs/home-light.png" alt="Pearl, home in light" width="220"> |
+| <img src="Pearl/Docs/home-dark.png" alt="Pearl, home" width="200"> | <img src="Pearl/Docs/budgets.png" alt="Pearl, budgets" width="200"> | <img src="Pearl/Docs/home-light.png" alt="Pearl, home in light" width="200"> |
 
 [Read more about Pearl](Pearl/README.md)
 
@@ -31,7 +31,7 @@ Habit tracker. Each habit is a light. Hold it to mark the habit done, and the ro
 
 | Today | Holding a light | Today in light |
 | --- | --- | --- |
-| <img src="Lumen/Docs/home-dark.png" alt="Lumen, today" width="220"> | <img src="Lumen/Docs/hold.png" alt="Lumen, holding a light" width="220"> | <img src="Lumen/Docs/home-light.png" alt="Lumen, today in light" width="220"> |
+| <img src="Lumen/Docs/home-dark.png" alt="Lumen, today" width="200"> | <img src="Lumen/Docs/hold.png" alt="Lumen, holding a light" width="200"> | <img src="Lumen/Docs/home-light.png" alt="Lumen, today in light" width="200"> |
 
 [Read more about Lumen](Lumen/README.md)
 
@@ -41,7 +41,7 @@ Workout log and rest timer. A machined steel weight heats up as you train and co
 
 | Today | Lifting | Today in light |
 | --- | --- | --- |
-| <img src="Klang/Docs/home-dark.png" alt="Klang, today" width="220"> | <img src="Klang/Docs/live.png" alt="Klang, lifting" width="220"> | <img src="Klang/Docs/home-light.png" alt="Klang, today in light" width="220"> |
+| <img src="Klang/Docs/home-dark.png" alt="Klang, today" width="200"> | <img src="Klang/Docs/live.png" alt="Klang, lifting" width="200"> | <img src="Klang/Docs/home-light.png" alt="Klang, today in light" width="200"> |
 
 [Read more about Klang](Klang/README.md)
 
@@ -51,7 +51,7 @@ Micro-journal. One small page at a time, each kept in a mood. Pages are transluc
 
 | Home | Writing | Home in light |
 | --- | --- | --- |
-| <img src="Vellum/Docs/home-dark.png" alt="Vellum, home" width="220"> | <img src="Vellum/Docs/compose.png" alt="Vellum, writing" width="220"> | <img src="Vellum/Docs/home-light.png" alt="Vellum, home in light" width="220"> |
+| <img src="Vellum/Docs/home-dark.png" alt="Vellum, home" width="200"> | <img src="Vellum/Docs/compose.png" alt="Vellum, writing" width="200"> | <img src="Vellum/Docs/home-light.png" alt="Vellum, home in light" width="200"> |
 
 [Read more about Vellum](Vellum/README.md)
 
@@ -61,7 +61,7 @@ Storefront. Twenty-four household objects you can turn by hand, in every finish.
 
 | Shop | A product | Shop in light |
 | --- | --- | --- |
-| <img src="Slowgoods/Docs/home-dark.png" alt="Slowgoods, shop" width="220"> | <img src="Slowgoods/Docs/product.png" alt="Slowgoods, a product" width="220"> | <img src="Slowgoods/Docs/home-light.png" alt="Slowgoods, shop in light" width="220"> |
+| <img src="Slowgoods/Docs/home-dark.png" alt="Slowgoods, shop" width="200"> | <img src="Slowgoods/Docs/product.png" alt="Slowgoods, a product" width="200"> | <img src="Slowgoods/Docs/home-light.png" alt="Slowgoods, shop in light" width="200"> |
 
 [Read more about Slowgoods](Slowgoods/README.md)
 
@@ -71,7 +71,7 @@ Trip planner. The next trip is an instrument: a globe in a set of rings, with th
 
 | Now | The plan | Now in light |
 | --- | --- | --- |
-| <img src="Meridian/Docs/home-dark.png" alt="Meridian, now" width="220"> | <img src="Meridian/Docs/plan.png" alt="Meridian, the plan" width="220"> | <img src="Meridian/Docs/home-light.png" alt="Meridian, now in light" width="220"> |
+| <img src="Meridian/Docs/home-dark.png" alt="Meridian, now" width="200"> | <img src="Meridian/Docs/plan.png" alt="Meridian, the plan" width="200"> | <img src="Meridian/Docs/home-light.png" alt="Meridian, now in light" width="200"> |
 
 [Read more about Meridian](Meridian/README.md)
 
@@ -81,7 +81,7 @@ Focus timer. A black stone lies in raked sand, and each minute you focus draws o
 
 | Setting a length | The garden | Setting a length in light |
 | --- | --- | --- |
-| <img src="Basalt/Docs/home-dark.png" alt="Basalt, setting a length" width="220"> | <img src="Basalt/Docs/garden.png" alt="Basalt, the garden" width="220"> | <img src="Basalt/Docs/home-light.png" alt="Basalt, setting a length in light" width="220"> |
+| <img src="Basalt/Docs/home-dark.png" alt="Basalt, setting a length" width="200"> | <img src="Basalt/Docs/garden.png" alt="Basalt, the garden" width="200"> | <img src="Basalt/Docs/home-light.png" alt="Basalt, setting a length in light" width="200"> |
 
 [Read more about Basalt](Basalt/README.md)
 
@@ -91,7 +91,7 @@ Weather. One cloud over the sea, under the real sun and moon of the place you ch
 
 | Home at golden hour | A storm | Places |
 | --- | --- | --- |
-| <img src="Cirrus/Docs/home-dark.png" alt="Cirrus, home at golden hour" width="220"> | <img src="Cirrus/Docs/storm.png" alt="Cirrus, a storm" width="220"> | <img src="Cirrus/Docs/places.png" alt="Cirrus, places" width="220"> |
+| <img src="Cirrus/Docs/home-dark.png" alt="Cirrus, home at golden hour" width="200"> | <img src="Cirrus/Docs/storm.png" alt="Cirrus, a storm" width="200"> | <img src="Cirrus/Docs/places.png" alt="Cirrus, places" width="200"> |
 
 [Read more about Cirrus](Cirrus/README.md)
 
@@ -101,7 +101,7 @@ Music player. A shelf of translucent coloured records and a deck with a working 
 
 | The shelf | The player | The shelf in light |
 | --- | --- | --- |
-| <img src="Lacquer/Docs/home-dark.png" alt="Lacquer, the shelf" width="220"> | <img src="Lacquer/Docs/player.png" alt="Lacquer, the player" width="220"> | <img src="Lacquer/Docs/home-light.png" alt="Lacquer, the shelf in light" width="220"> |
+| <img src="Lacquer/Docs/home-dark.png" alt="Lacquer, the shelf" width="200"> | <img src="Lacquer/Docs/player.png" alt="Lacquer, the player" width="200"> | <img src="Lacquer/Docs/home-light.png" alt="Lacquer, the shelf in light" width="200"> |
 
 [Read more about Lacquer](Lacquer/README.md)
 
@@ -111,7 +111,7 @@ Flashcards with spaced repetition. Each deck is a rough stone, and every word yo
 
 | Home | Reviewing | Home in light |
 | --- | --- | --- |
-| <img src="Facet/Docs/home-dark.png" alt="Facet, home" width="220"> | <img src="Facet/Docs/study.png" alt="Facet, reviewing" width="220"> | <img src="Facet/Docs/home-light.png" alt="Facet, home in light" width="220"> |
+| <img src="Facet/Docs/home-dark.png" alt="Facet, home" width="200"> | <img src="Facet/Docs/study.png" alt="Facet, reviewing" width="200"> | <img src="Facet/Docs/home-light.png" alt="Facet, home in light" width="200"> |
 
 [Read more about Facet](Facet/README.md)
 
